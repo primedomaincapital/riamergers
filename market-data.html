@@ -52,7 +52,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;fon
 .serif{font-family:'Libre Baskerville',serif}
 .masthead{position:relative;z-index:1;text-align:center;padding:26px;border-bottom:3px double var(--ink)}
 .masthead .dateline{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--mut)}
-.masthead h1{font-family:'Libre Baskerville',serif;font-size:15px;letter-spacing:.5em;text-transform:uppercase;margin-top:8px;color:var(--ink)}
+.masthead .brand{font-family:'Libre Baskerville',serif;font-size:15px;letter-spacing:.5em;text-transform:uppercase;margin-top:8px;color:var(--ink)}
 .hero{position:relative;z-index:1;min-height:94vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:130px 40px 110px;overflow:hidden;background:#10141f}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero-veil{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(16,20,31,.62),rgba(16,20,31,.32) 45%,rgba(16,20,31,.9))}
@@ -134,7 +134,7 @@ table.figs td.v{white-space:nowrap;font-weight:600;color:inherit}
 
 /* Phase 1 assembly 2026-10-31 */
 @media (max-width:900px){h1{font-size:clamp(44px,11vw,72px)!important}}
-@media (max-width:900px){.deal .eyebrow,.hero .kicker,.masthead .dateline,.masthead h1{letter-spacing:.18em!important}}
+@media (max-width:900px){.deal .eyebrow,.hero .kicker,.masthead .dateline,.masthead .brand{letter-spacing:.18em!important}}
 </style>
 <style>
 /* Mobile rendering fix 2026-10-31: domain H1 lines, stacked nav, header clearance */
@@ -150,7 +150,7 @@ main h1 .h1-title{display:block!important}
 <body>
 <div class="masthead reveal">
   <div class="dateline">Est. MMXXVI · Private Treaty Sale</div>
-  <h1>Prime Domain Capital</h1>
+  <div class="brand">Prime Domain Capital</div>
 </div>
 
 <main class="data">
