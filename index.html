@@ -24,14 +24,14 @@ body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;fon
 .serif{font-family:'Libre Baskerville',serif}
 .masthead{position:relative;z-index:1;text-align:center;padding:26px;border-bottom:3px double var(--ink)}
 .masthead .dateline{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--mut)}
-.masthead h1{font-family:'Libre Baskerville',serif;font-size:15px;letter-spacing:.5em;text-transform:uppercase;margin-top:8px;color:var(--ink)}
+.masthead .brand{font-family:'Libre Baskerville',serif;font-size:15px;letter-spacing:.5em;text-transform:uppercase;margin-top:8px;color:var(--ink)}
 .hero{position:relative;z-index:1;min-height:94vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:130px 40px 110px;overflow:hidden;background:#10141f}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero-veil{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(16,20,31,.62),rgba(16,20,31,.32) 45%,rgba(16,20,31,.9))}
 .hero>*:not(.hero-video):not(.hero-veil){position:relative;z-index:2}
 .hero .kicker{font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--brass-lt);margin-bottom:24px}
-.hero h2{font-family:'Libre Baskerville',serif;font-weight:700;font-size:clamp(46px,7vw,100px);line-height:1.08;letter-spacing:-.01em;color:var(--paper)}
-.hero h2 em{font-style:italic;color:var(--brass-lt)}
+.hero h1{font-family:'Libre Baskerville',serif;font-weight:700;font-size:clamp(46px,7vw,100px);line-height:1.08;letter-spacing:-.01em;color:var(--paper)}
+.hero h1 em{font-style:italic;color:var(--brass-lt)}
 .hero .rule{background:var(--brass-lt)}
 .hero .standfirst{margin:28px auto 0;max-width:58ch;font-size:20px;color:#ddd6c4;font-weight:300}
 .hero-cta{margin-top:44px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
@@ -82,12 +82,12 @@ footer a{color:var(--brass);text-decoration:none;font-weight:500}
 <body>
 <div class="masthead reveal">
   <div class="dateline">Est. MMXXVI · Private Treaty Sale</div>
-  <h1>Prime Domain Capital</h1>
+  <div class="brand">Prime Domain Capital</div>
 </div>
 <header class="hero">
   <video class="hero-video" autoplay muted loop playsinline><source src="video/hero.mp4" type="video/mp4"></source></video><div class="hero-veil"></div>
   <div class="kicker reveal">The M&amp;A intelligence desk of wealth management</div>
-  <h2 class="reveal">RIA<em>Mergers</em>.com</h2>
+  <h1 class="reveal">RIA<em>Mergers</em>.com</h1>
   <div class="rule reveal" style="margin:26px auto"></div>
   <p class="standfirst reveal">Three hundred RIA deals a year. Billions changing hands. One domain that names the entire market — the definitive address for mergers and acquisitions intelligence in wealth management.</p>
   <div class="hero-cta reveal">
