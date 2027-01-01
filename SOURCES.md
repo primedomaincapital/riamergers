@@ -19,3 +19,5 @@ Canvas deal-network animation removed October 17, 2026 (replaced by cinematic vi
 Swapped under the portfolio-wide image audit. Every pick personally verified by Q before swap; Pexels License (free for commercial use). Full provenance: ~/workspace/site-deploy/image-replace/ (batch/round manifests + verification-log.md). Originals backed up in pages-backup-20261020-images/.
 - images/photo2.jpg — Pexels 5717314
 - images/photo5.jpg — Pexels 5847369
+
+- photo2.jpg — Pexels photo 2387624 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
